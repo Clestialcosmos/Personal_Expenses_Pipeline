@@ -1,0 +1,14 @@
+date,merchant,amount,category,reason
+,swiggy,200.0,Food,Invalid date
+2024-02-24,ola,0.0,Travel,Invalid amount
+,swiggy,200.0,Food,Invalid date
+2024-02-24,ola,0.0,Travel,Invalid amount
+,swiggy,200.0,Food,Invalid date
+2024-02-24,ola,0.0,Travel,Invalid amount
+,swiggy,200.0,Food,Invalid date
+2024-02-24,ola,0.0,Travel,Invalid amount
+,zomato,275.0,Food,Invalid date
+2024-04-22,swiggy,0.0,Food,Invalid amount
+,ola,185.0,Travel,Invalid date
+,swiggy,200.0,Food,Invalid date
+2024-09-05,ola,0.0,Travel,Invalid amount
